@@ -1,0 +1,46 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F3F4F6"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/chartTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📊 Role Distribution Pie Chart"
+        android:textSize="20sp"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:padding="10dp"
+        android:textStyle="bold"
+        android:background="#E0E7FF"
+        android:elevation="4dp" />
+
+    <WebView
+        android:id="@+id/pieChartWebView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:elevation="2dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/refreshButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔄 Refresh Chart"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="#4F46E5"
+        android:padding="12dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:layout_gravity="center"
+        android:elevation="4dp" />
+
+</LinearLayout>
+

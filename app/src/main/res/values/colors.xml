@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    //splashscreen : gradient1
+    <color name="start2_color">#ffdde1</color>
+    <color name="end2_color">#fc67fa</color>
+
+    //homescreen : gradient2
+    <color name="start_color">#ffc0cb</color>
+    <color name="end_color">#800080</color>
+
+    //login pages : gradient3
+    <color name="login_color">#d9a7c7</color>
+    <color name="login2_color">#fffcdc</color>
+
+    <color name="lavender">#8692f7</color>
+
+</resources>
